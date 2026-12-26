@@ -1,4 +1,4 @@
-var myGenrDate = "2026-12-20 05:42:22"; 
+var myGenrDate = "2026-12-27 00:37:15"; 
 var myData0 = [
    {
      type: "line", showInLegend: true, legendText: "Weight", name: "Weight",
@@ -3631,6 +3631,13 @@ var myData0 = [
        { x: new Date(2026,11,17,13,1,1), y: 77.6 },
        { x: new Date(2026,11,18,13,1,1), y: 76.8 },
        { x: new Date(2026,11,19,13,1,1), y: 76.3 },
+       { x: new Date(2026,11,20,13,1,1), y: 76.2 },
+       { x: new Date(2026,11,21,13,1,1), y: 76.9 },
+       { x: new Date(2026,11,22,13,1,1), y: 76.8 },
+       { x: new Date(2026,11,23,13,1,1), y: 77.1 },
+       { x: new Date(2026,11,24,13,1,1), y: 76.6 },
+       { x: new Date(2026,11,25,13,1,1), y: 77.1 },
+       { x: new Date(2026,11,26,13,1,1), y: 77 },
      ]
    },
    {
@@ -5771,6 +5778,7 @@ var myData0 = [
        { x: new Date(2026,10,2,13,1,1), y: 500 },
        { x: new Date(2026,10,4,13,1,1), y: 500 },
        { x: new Date(2026,10,16,13,1,1), y: 500 },
+       { x: new Date(2026,11,22,13,1,1), y: 500 },
      ]
    },
    {
